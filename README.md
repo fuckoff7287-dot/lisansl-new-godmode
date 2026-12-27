@@ -1,0 +1,2 @@
+# lisansl-new-godmode
+Checklua
